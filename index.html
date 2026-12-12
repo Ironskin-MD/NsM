@@ -104,7 +104,7 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 		<div id="init-lacking"><p>Browser lacks capabilities required to play.</p><p>Upgrade or switch to another browser.</p></div>
 		<div id="init-loading"><div>Loading&hellip;</div></div>
 	</div>
-	<tw-storydata name="nature&#39;s mockery" startnode="65" creator="Twine" creator-version="2.10.0" format="SugarCube" format-version="2.37.3" ifid="72636F95-C071-4BCB-A1C2-D9438EF0AE76" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">@-webkit-keyframes shakeanim {
+	<tw-storydata name="nature&#39;s mockery" startnode="65" creator="Twine" creator-version="2.12.1" format="SugarCube" format-version="2.37.3" ifid="72636F95-C071-4BCB-A1C2-D9438EF0AE76" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">@-webkit-keyframes shakeanim {
 	0% { -webkit-transform: translate(2px, 1px) rotate(0deg); }
 	10% { -webkit-transform: translate(-1px, -2px) rotate(-1deg); }
 	20% { -webkit-transform: translate(-3px, 0px) rotate(1deg); }
@@ -710,20 +710,26 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 我原本计划还要再多一个成就功能的，但是现在做完了我有点犯懒不想再去搞一个新东西了。&lt;br&gt;
 所以我就多写了几个if，那么让我们来看看你完成了哪些成就。&lt;br&gt;&lt;br&gt;&lt;br&gt;
 
+
 &lt;&lt;if $es_f_f != 0&gt;&gt;
+  @@好奇心害死...@@ //看遍房子的每一个角落// &lt;br&gt;
   哦，看来你有着强烈的探索欲望，把房子摸了个遍。&lt;br&gt;
   谢谢你游玩了游戏的大部分内容。&lt;br&gt;
   如果所有恐怖游戏的主角都像你一样就好了。
 &lt;&lt;else&gt;&gt;
+  @@color:grey;好奇心害死...@@ //看遍房子的每一个角落// &lt;br&gt;
   哦，看起来你没能发现房子里的异常，没关系，你还有机会，毕竟这只是个游戏。&lt;br&gt;
   如果你还想再玩的话，我会在下面放一些返回链接。
 &lt;&lt;/if&gt;&gt;
 &lt;br&gt;&lt;br&gt;
+
 &lt;&lt;if $es_f_g != 0&gt;&gt;
+  @@这可不是摆设@@ //从车库逃出生天//&lt;br&gt;
   哦，看起来你成功地从车库里逃出来了，了不起。&lt;br&gt;
   那个场景把我的头都写大了，我都要看着示意图才能正确地描述方向。&lt;br&gt;
   以后我写迷宫场景一定要用参照物来写，不然这样全靠方向写确实太难而且太有歧义了，毕竟每个人的游玩理解不一样。
 &lt;&lt;else&gt;&gt;
+  @@color:grey;这可不是摆设@@ //从车库逃出生天//&lt;br&gt;
   哦，你重玩的时候要试试从车库走吗？&lt;br&gt;
   额，我的意思是说...那个场景确实挺耗时间的，如果你能在还有光的时候记一下布局就太好了。&lt;br&gt;
   &lt;&lt;linkreplace &quot;点我查看攻略&quot;&gt;&gt;
@@ -733,31 +739,41 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 &lt;&lt;/if&gt;&gt;
 &lt;br&gt;&lt;br&gt;
 &lt;&lt;if $es_f_w != 0&gt;&gt;
+@@就像那些动作片！@@ //从窗户逃出升天//&lt;br&gt;
 这才是我想要的可选逃离方式，我是说场景里那么多窗户为什么不能直接破开一扇然后跑呢？&lt;br&gt;
 也有游戏设定是窗户被什么邪恶力量封闭了或者加强了什么的，这倒是能圆回来。&lt;br&gt;
 我可能有点吹毛求疵了，但我玩的时候就是忍不住去思考这个问题。
 &lt;&lt;else&gt;&gt;
+@@color:grey;就像那些动作片！@@ //从窗户逃出升天//&lt;br&gt;
 哦，其实你要跑的话也有更简单的方式的。很明显，对吧？
 &lt;&lt;/if&gt;&gt;
 &lt;br&gt;&lt;br&gt;
 &lt;&lt;if $be_catch != 0&gt;&gt;
+@@坏结局？真结局？@@ //成为新造的人//&lt;br&gt;
   哦，看起来你被抓到了，常有的事。&lt;br&gt;
   被抓住的结算页面也是特地设置成那样的，我更喜欢臆想的恐惧。&lt;br&gt;
   不过还是跳杀拿下我的次数更多。（小声）&lt;br&gt;&lt;br&gt;
 &lt;&lt;/if&gt;&gt;
 
 &lt;&lt;if $hide_bath != 0&gt;&gt;
+@@马拉之死@@ //在浴缸中躲藏// ==关联在哪？？？==&lt;br&gt;
 浴缸，不是很有创意，但是我还挺喜欢的。&lt;br&gt;
 浴缸、泡泡浴、小黄鸭。我从小就想这样洗澡，当然了是看猫和老鼠看得。&lt;br&gt;&lt;br&gt;
+&lt;&lt;else&gt;&gt;
+@@color:grey;马拉之死@@ //在浴缸中躲藏// ==关联在哪？？？==&lt;br&gt;&lt;br&gt;
 &lt;&lt;/if&gt;&gt;
 &lt;&lt;if $hide_bed != 0&gt;&gt;
+@@oldschool@@ //在衣柜中躲藏//&lt;br&gt;
 啊，衣柜，经典的躲藏地点。&lt;br&gt;
 如果你能一看到有衣柜就能知道这里之后可以躲的话，我要给你鼓鼓掌。&lt;br&gt;
 *clab**clab**clab*&lt;br&gt;
 太有游戏理解了。&lt;br&gt;&lt;br&gt;
+&lt;&lt;else&gt;&gt;
+@@color:grey;oldschool@@ //在衣柜中躲藏//&lt;br&gt;&lt;br&gt;
 &lt;&lt;/if&gt;&gt;
 
 &lt;&lt;if $rope != 0 and $sofa == 1&gt;&gt;
+@@小手不干净@@ //拉下车库的应急拉绳并将液体抹在沙发上//&lt;br&gt;
 哦，你还真是个小调皮。&lt;br&gt;
 我本来想说一个限制级俏皮话的，但仔细想想还是算了。&lt;br&gt;
 但我还有一个全年龄向的俏皮话可以说。&lt;br&gt;
@@ -765,15 +781,22 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 “捣蛋鬼别捣蛋，捣蛋鬼别捣蛋，捣蛋鬼别捣蛋。”&lt;br&gt;
 (🤞🦊：“嗷，讨厌。”)
 &lt;&lt;else&gt;&gt;
+@@color:grey;小手不干净@@ //拉下车库的应急拉绳并将液体抹在沙发上//&lt;br&gt;
   看来你圣诞节不会收到煤炭了，那是件好事不是吗？
 &lt;&lt;/if&gt;&gt;
 &lt;br&gt;&lt;br&gt;
 &lt;&lt;if $bad_luck != 0&gt;&gt;
+@@自欺欺人@@ //躲在浴缸或衣柜里时被发现//&lt;br&gt;
 其实...是有70%的概率不会被抓出来的。&lt;br&gt;
 从某种角度上来说还是挺幸运的。&lt;br&gt;&lt;br&gt;
+&lt;&lt;else&gt;&gt;
+@@color:grey;自欺欺人@@ //如果躲藏时运气很差的话...？//&lt;br&gt;&lt;br&gt;
 &lt;&lt;/if&gt;&gt;
 &lt;&lt;if $act_like_nature != 0&gt;&gt;
+@@没关系，很自然@@ //驾车回家时按喇叭，借机超车//&lt;br&gt;
 没关系，很自然。（真的有人能看懂这一条吗？我很怀疑）&lt;br&gt;&lt;br&gt;
+&lt;&lt;else&gt;&gt;
+@@color:grey;没关系，很自然@@ //如果驾车回家时随心所欲的话...？//&lt;br&gt;&lt;br&gt;
 &lt;&lt;/if&gt;&gt;
 
 
@@ -919,6 +942,7 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
   [[环顾四周|卧室][$distance += 0.5]]
 &lt;&lt;else&gt;&gt;
 [[检查...床底？|床底]]
+&lt;br&gt;
 [[环顾四周|卧室]]
 &lt;&lt;/if&gt;&gt;
 &lt;&lt;/nobr&gt;&gt;</tw-passagedata><tw-passagedata pid="29" name="床底" tags="" position="2625,725" size="100,100">&lt;&lt;nobr&gt;&gt;
@@ -1170,7 +1194,7 @@ var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZa
 &lt;&lt;/linkreplace&gt;&gt;
 
 &lt;&lt;/nobr&gt;&gt;</tw-passagedata><tw-passagedata pid="37" name="即将出门" tags="" position="1350,100" size="100,100">&lt;&lt;nobr&gt;&gt;
-&lt;&lt;if previous() is &quot;准备出门&quot;&gt;&gt;
+&lt;&lt;if previous() is 准备出门&gt;&gt;
 &lt;&lt;if $note === 1&gt;&gt;
 你将这张纸条揉成一团，扔向垃圾桶，纸团击中了垃圾桶的边缘，落到了地上。&quot;见鬼。&quot;你暗暗咒骂道。等下再回来收拾吧，现在出门要紧。
 &lt;&lt;else&gt;&gt;
